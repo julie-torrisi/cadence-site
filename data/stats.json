@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-15T07:39:12.923Z",
+  "updated": "2026-12-16T04:44:52.914Z",
   "sample": false,
   "offline": false,
   "owner": "julie-torrisi",
-  "repos_tracked": 10,
+  "repos_tracked": 7,
   "activity": {
     "weeks": 12,
     "grid": [
@@ -184,8 +184,8 @@
         },
         {
           "date": "2026-10-22",
-          "commits": 5,
-          "ai": 5,
+          "commits": 1,
+          "ai": 1,
           "ship": null,
           "future": false
         },
@@ -323,22 +323,22 @@
         },
         {
           "date": "2026-11-10",
-          "commits": 22,
-          "ai": 22,
+          "commits": 2,
+          "ai": 2,
           "ship": null,
           "future": false
         },
         {
           "date": "2026-11-11",
-          "commits": 29,
-          "ai": 28,
+          "commits": 0,
+          "ai": 0,
           "ship": null,
           "future": false
         },
         {
           "date": "2026-11-12",
-          "commits": 10,
-          "ai": 10,
+          "commits": 0,
+          "ai": 0,
           "ship": null,
           "future": false
         },
@@ -374,8 +374,8 @@
         },
         {
           "date": "2026-11-17",
-          "commits": 3,
-          "ai": 3,
+          "commits": 0,
+          "ai": 0,
           "ship": null,
           "future": false
         },
@@ -578,8 +578,8 @@
         },
         {
           "date": "2026-12-15",
-          "commits": 0,
-          "ai": 0,
+          "commits": 3,
+          "ai": 1,
           "ship": null,
           "future": false
         },
@@ -620,10 +620,10 @@
         }
       ]
     ],
-    "active_days": 21,
-    "commits": 179,
-    "ai_commits": 146,
-    "ai_share": 82
+    "active_days": 19,
+    "commits": 116,
+    "ai_commits": 82,
+    "ai_share": 71
   },
   "funnel": {
     "exploring": 0,
