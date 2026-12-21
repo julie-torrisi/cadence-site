@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T15:41:03.807Z",
+  "updated": "2026-12-21T19:49:05.315Z",
   "sample": false,
   "offline": false,
   "owner": "julie-torrisi",
@@ -7,57 +7,6 @@
   "activity": {
     "weeks": 12,
     "grid": [
-      [
-        {
-          "date": "2026-09-28",
-          "commits": 0,
-          "ai": 0,
-          "ship": null,
-          "future": false
-        },
-        {
-          "date": "2026-09-29",
-          "commits": 0,
-          "ai": 0,
-          "ship": null,
-          "future": false
-        },
-        {
-          "date": "2026-09-30",
-          "commits": 0,
-          "ai": 0,
-          "ship": null,
-          "future": false
-        },
-        {
-          "date": "2026-10-01",
-          "commits": 0,
-          "ai": 0,
-          "ship": null,
-          "future": false
-        },
-        {
-          "date": "2026-10-02",
-          "commits": 1,
-          "ai": 0,
-          "ship": null,
-          "future": false
-        },
-        {
-          "date": "2026-10-03",
-          "commits": 0,
-          "ai": 0,
-          "ship": null,
-          "future": false
-        },
-        {
-          "date": "2026-10-04",
-          "commits": 0,
-          "ai": 0,
-          "ship": null,
-          "future": false
-        }
-      ],
       [
         {
           "date": "2026-10-05",
@@ -618,9 +567,60 @@
           "ship": null,
           "future": false
         }
+      ],
+      [
+        {
+          "date": "2026-12-21",
+          "commits": 0,
+          "ai": 0,
+          "ship": null,
+          "future": false
+        },
+        {
+          "date": "2026-12-22",
+          "commits": 0,
+          "ai": 0,
+          "ship": null,
+          "future": true
+        },
+        {
+          "date": "2026-12-23",
+          "commits": 0,
+          "ai": 0,
+          "ship": null,
+          "future": true
+        },
+        {
+          "date": "2026-12-24",
+          "commits": 0,
+          "ai": 0,
+          "ship": null,
+          "future": true
+        },
+        {
+          "date": "2026-12-25",
+          "commits": 0,
+          "ai": 0,
+          "ship": null,
+          "future": true
+        },
+        {
+          "date": "2026-12-26",
+          "commits": 0,
+          "ai": 0,
+          "ship": null,
+          "future": true
+        },
+        {
+          "date": "2026-12-27",
+          "commits": 0,
+          "ai": 0,
+          "ship": null,
+          "future": true
+        }
       ]
     ],
-    "active_days": 19,
+    "active_days": 18,
     "commits": 116,
     "ai_commits": 82,
     "ai_share": 71
