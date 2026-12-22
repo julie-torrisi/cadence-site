@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T19:49:05.315Z",
+  "updated": "2026-12-22T17:33:02.817Z",
   "sample": false,
   "offline": false,
   "owner": "julie-torrisi",
@@ -581,7 +581,7 @@
           "commits": 0,
           "ai": 0,
           "ship": null,
-          "future": true
+          "future": false
         },
         {
           "date": "2026-12-23",
